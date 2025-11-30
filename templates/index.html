@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тестирование GREEN API</title>
+
+    <link rel="icon" href="{{ url_for('favicon.png') }}">
+
+    <link rel="stylesheet" href="{{ url_for('style.css') }}">
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+
+</head>
+<body class="vh-100 bg-light">
+
+<div class="container-fluid h-100">
+    <div class="row h-100 g-0">
+
+        <div class="col-6 form-fields shadow-lg bg-white">
+            <h2 class="mb-4 border-bottom pb-2">Параметры</h2>
+
+            <div class="form-content">
+
+                <div class="section-block">
+                    <div class="form-row">
+                        <label for="idInstance">idInstance</label>
+                        <input type="text" id="idInstance" placeholder="Введите idInstance">
+                    </div>
+
+                    <div class="form-row">
+                        <label for="ApiTokenInstance">ApiTokenInstance</label>
+                        <input type="text" id="ApiTokenInstance" placeholder="Введите ApiTokenInstance">
+                    </div>
+                </div>
+
+                <hr>
+
+                <div class="section-block">
+                    <div class="form-row">
+                        <button class="btn btn-success api-btn" id="getSettings" disabled>getSettings</button>
+                    </div>
+
+                    <div class="form-row">
+                        <button class="btn btn-success api-btn" id="getStateInstance" disabled>getStateInstance</button>
+                    </div>
+                </div>
+
+                <hr>
+
+                <div class="section-block">
+                    <div class="form-row">
+                        <input type="text" id="chatId" placeholder="Введите chatId">
+                    </div>
+
+                    <hr>
+
+                    <div class="form-row">
+                        <textarea id="message" placeholder="Введите сообщение"></textarea>
+                    </div>
+
+                    <div class="form-row">
+                        <button class="btn btn-success api-btn" id="sendMessage" disabled>sendMessage</button>
+                    </div>
+
+
+                    <div class="form-row">
+                        <input type="text" id="urlFile" placeholder="Введите ссылку на файл">
+                    </div>
+
+                    <div class="form-row">
+                        <button class="btn btn-success api-btn" id="sendFileByUrl" disabled>sendFileByUrl</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="col-6 form-result shadow-lg bg-white border-start">
+            <h2 class="mb-4 border-bottom pb-2">Ответ</h2>
+
+            <div class="result-content">
+                <textarea id="apiResult"
+                          placeholder="Здесь будет отображаться ответ от API..."></textarea>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="{{ url_for('script.js') }}"></script>
+
+</body>
+</html>

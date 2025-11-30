@@ -1,0 +1,1 @@
+MAIN_URL = "https://api.green-api.com"
